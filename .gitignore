@@ -1,0 +1,103 @@
+# =========================
+# Python Basics
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# FastAPI / Backend
+# =========================
+# Uvicorn / Gunicorn logs
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# =========================
+# Build / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# Jupyter / Experiments
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Machine Learning / RL
+# =========================
+# Datasets (usually large)
+data/
+datasets/
+
+# Model checkpoints / weights
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+
+# Training outputs
+runs/
+logs/
+outputs/
+results/
+
+# TensorBoard
+tensorboard/
+events.out.tfevents.*
+
+# =========================
+# Caches
+# =========================
+.cache/
+*.cache
+pip-cache/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+*.swp
+
+*.tar
